@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.npz binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.otf binary
+*.stl binary
+*.STL binary
+assets/** -text linguist-vendored
+outputs/** -text linguist-generated
+logs/** -text linguist-generated

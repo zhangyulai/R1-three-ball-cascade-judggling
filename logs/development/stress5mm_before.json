@@ -1,0 +1,1000 @@
+{
+  "jitter_mm": 5.0,
+  "runs": [
+    {
+      "phase": 5,
+      "seed": 100,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.32620121908643274,
+          0.1383588872881049,
+          0.7429055272190989
+        ],
+        [
+          0.3207400351983247,
+          -0.1419638313114839,
+          0.7429055272190989
+        ],
+        [
+          0.32773654395106216,
+          0.22096471704064688,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6229
+    },
+    {
+      "phase": 5,
+      "seed": 101,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.3272867278375182,
+          0.13598755735184173,
+          0.7429055272190989
+        ],
+        [
+          0.32569945690111246,
+          -0.13648056516613188,
+          0.7429055272190989
+        ],
+        [
+          0.3209432856119693,
+          0.22422725686422915,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 54.9443
+    },
+    {
+      "phase": 5,
+      "seed": 102,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.31945131423145573,
+          0.1382527821668283,
+          0.7429055272190989
+        ],
+        [
+          0.3260897705532411,
+          -0.13942074465082305,
+          0.7429055272190989
+        ],
+        [
+          0.324848995215463,
+          0.21963884160305983,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 50.5101
+    },
+    {
+      "phase": 5,
+      "seed": 103,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.32097823510864215,
+          0.1346365292446865,
+          0.7429055272190989
+        ],
+        [
+          0.31967150006235573,
+          -0.1337915605624917,
+          0.7429055272190989
+        ],
+        [
+          0.3265754248838037,
+          0.21603562433580473,
+          1.4477220600000003
+        ]
+      ],
+      "passed": false,
+      "consecutive_catches": 1,
+      "per_ball": [
+        1,
+        0,
+        0
+      ],
+      "violations": [
+        [
+          1027,
+          "ball 1 body/floor"
+        ],
+        [
+          1228,
+          "ball 1 drop"
+        ],
+        [
+          1857,
+          "throw order"
+        ],
+        [
+          2907,
+          "throw order"
+        ],
+        [
+          3957,
+          "throw order"
+        ],
+        [
+          5007,
+          "throw order"
+        ],
+        [
+          6057,
+          "throw order"
+        ],
+        [
+          7107,
+          "throw order"
+        ],
+        [
+          8157,
+          "throw order"
+        ],
+        [
+          9207,
+          "throw order"
+        ],
+        [
+          10257,
+          "throw order"
+        ],
+        [
+          11307,
+          "throw order"
+        ],
+        [
+          12357,
+          "throw order"
+        ],
+        [
+          13407,
+          "throw order"
+        ],
+        [
+          14457,
+          "throw order"
+        ],
+        [
+          15507,
+          "throw order"
+        ],
+        [
+          16557,
+          "throw order"
+        ],
+        [
+          17607,
+          "throw order"
+        ],
+        [
+          18657,
+          "throw order"
+        ],
+        [
+          19707,
+          "throw order"
+        ],
+        [
+          20757,
+          "throw order"
+        ],
+        [
+          21807,
+          "throw order"
+        ],
+        [
+          22857,
+          "throw order"
+        ],
+        [
+          23907,
+          "throw order"
+        ],
+        [
+          24957,
+          "throw order"
+        ],
+        [
+          26007,
+          "throw order"
+        ],
+        [
+          27057,
+          "throw order"
+        ],
+        [
+          28107,
+          "throw order"
+        ],
+        [
+          29157,
+          "throw order"
+        ],
+        [
+          30207,
+          "throw order"
+        ],
+        [
+          31257,
+          "throw order"
+        ],
+        [
+          32307,
+          "throw order"
+        ],
+        [
+          33357,
+          "throw order"
+        ]
+      ],
+      "duration_s": 34.0,
+      "peak_force_N": 117.1967
+    },
+    {
+      "phase": 5,
+      "seed": 104,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.326237050905108,
+          0.13931482850469948,
+          0.7429055272190989
+        ],
+        [
+          0.3200122910636809,
+          -0.1411392280390166,
+          0.7429055272190989
+        ],
+        [
+          0.32175069289155467,
+          0.2225388851812559,
+          1.4477220600000003
+        ]
+      ],
+      "passed": false,
+      "consecutive_catches": 1,
+      "per_ball": [
+        1,
+        0,
+        0
+      ],
+      "violations": [
+        [
+          1159,
+          "ball 1 drop"
+        ],
+        [
+          1263,
+          "ball 1 body/floor"
+        ],
+        [
+          1857,
+          "throw order"
+        ],
+        [
+          2907,
+          "throw order"
+        ],
+        [
+          3957,
+          "throw order"
+        ],
+        [
+          5007,
+          "throw order"
+        ],
+        [
+          6057,
+          "throw order"
+        ],
+        [
+          7107,
+          "throw order"
+        ],
+        [
+          8157,
+          "throw order"
+        ],
+        [
+          9207,
+          "throw order"
+        ],
+        [
+          10257,
+          "throw order"
+        ],
+        [
+          11307,
+          "throw order"
+        ],
+        [
+          12357,
+          "throw order"
+        ],
+        [
+          13407,
+          "throw order"
+        ],
+        [
+          14457,
+          "throw order"
+        ],
+        [
+          15507,
+          "throw order"
+        ],
+        [
+          16557,
+          "throw order"
+        ],
+        [
+          17607,
+          "throw order"
+        ],
+        [
+          18657,
+          "throw order"
+        ],
+        [
+          19707,
+          "throw order"
+        ],
+        [
+          20757,
+          "throw order"
+        ],
+        [
+          21807,
+          "throw order"
+        ],
+        [
+          22857,
+          "throw order"
+        ],
+        [
+          23907,
+          "throw order"
+        ],
+        [
+          24957,
+          "throw order"
+        ],
+        [
+          26007,
+          "throw order"
+        ],
+        [
+          27057,
+          "throw order"
+        ],
+        [
+          28107,
+          "throw order"
+        ],
+        [
+          29157,
+          "throw order"
+        ],
+        [
+          30207,
+          "throw order"
+        ],
+        [
+          31257,
+          "throw order"
+        ],
+        [
+          32307,
+          "throw order"
+        ],
+        [
+          33357,
+          "throw order"
+        ]
+      ],
+      "duration_s": 34.0,
+      "peak_force_N": 132.9395
+    },
+    {
+      "phase": 5,
+      "seed": 105,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.3242333561174281,
+          0.1423079447732386,
+          0.7429055272190989
+        ],
+        [
+          0.3188186973358789,
+          -0.13732630360072848,
+          0.7429055272190989
+        ],
+        [
+          0.3219643895148296,
+          0.21706016236046646,
+          1.4477220600000003
+        ]
+      ],
+      "passed": false,
+      "consecutive_catches": 1,
+      "per_ball": [
+        1,
+        0,
+        0
+      ],
+      "violations": [
+        [
+          1069,
+          "ball 1 body/floor"
+        ],
+        [
+          1169,
+          "ball 1 drop"
+        ],
+        [
+          1857,
+          "throw order"
+        ],
+        [
+          2907,
+          "throw order"
+        ],
+        [
+          3957,
+          "throw order"
+        ],
+        [
+          5007,
+          "throw order"
+        ],
+        [
+          6057,
+          "throw order"
+        ],
+        [
+          7107,
+          "throw order"
+        ],
+        [
+          8157,
+          "throw order"
+        ],
+        [
+          9207,
+          "throw order"
+        ],
+        [
+          10257,
+          "throw order"
+        ],
+        [
+          11307,
+          "throw order"
+        ],
+        [
+          12357,
+          "throw order"
+        ],
+        [
+          13407,
+          "throw order"
+        ],
+        [
+          14457,
+          "throw order"
+        ],
+        [
+          15507,
+          "throw order"
+        ],
+        [
+          16557,
+          "throw order"
+        ],
+        [
+          17607,
+          "throw order"
+        ],
+        [
+          18657,
+          "throw order"
+        ],
+        [
+          19707,
+          "throw order"
+        ],
+        [
+          20757,
+          "throw order"
+        ],
+        [
+          21807,
+          "throw order"
+        ],
+        [
+          22857,
+          "throw order"
+        ],
+        [
+          23907,
+          "throw order"
+        ],
+        [
+          24957,
+          "throw order"
+        ],
+        [
+          26007,
+          "throw order"
+        ],
+        [
+          27057,
+          "throw order"
+        ],
+        [
+          28107,
+          "throw order"
+        ],
+        [
+          29157,
+          "throw order"
+        ],
+        [
+          30207,
+          "throw order"
+        ],
+        [
+          31257,
+          "throw order"
+        ],
+        [
+          32307,
+          "throw order"
+        ],
+        [
+          33357,
+          "throw order"
+        ]
+      ],
+      "duration_s": 34.0,
+      "peak_force_N": 124.664
+    },
+    {
+      "phase": 5,
+      "seed": 106,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.327675481336046,
+          0.13279734854736258,
+          0.7429055272190989
+        ],
+        [
+          0.319079269679722,
+          -0.13775069238715135,
+          0.7429055272190989
+        ],
+        [
+          0.32764442294603086,
+          0.21638799313744186,
+          1.4477220600000003
+        ]
+      ],
+      "passed": false,
+      "consecutive_catches": 1,
+      "per_ball": [
+        1,
+        0,
+        0
+      ],
+      "violations": [
+        [
+          1079,
+          "ball 1 body/floor"
+        ],
+        [
+          1161,
+          "ball 1 drop"
+        ],
+        [
+          1857,
+          "throw order"
+        ],
+        [
+          2907,
+          "throw order"
+        ],
+        [
+          3957,
+          "throw order"
+        ],
+        [
+          5007,
+          "throw order"
+        ],
+        [
+          6057,
+          "throw order"
+        ],
+        [
+          7107,
+          "throw order"
+        ],
+        [
+          8157,
+          "throw order"
+        ],
+        [
+          9207,
+          "throw order"
+        ],
+        [
+          10257,
+          "throw order"
+        ],
+        [
+          11307,
+          "throw order"
+        ],
+        [
+          12357,
+          "throw order"
+        ],
+        [
+          13407,
+          "throw order"
+        ],
+        [
+          14457,
+          "throw order"
+        ],
+        [
+          15507,
+          "throw order"
+        ],
+        [
+          16557,
+          "throw order"
+        ],
+        [
+          17607,
+          "throw order"
+        ],
+        [
+          18657,
+          "throw order"
+        ],
+        [
+          19707,
+          "throw order"
+        ],
+        [
+          20757,
+          "throw order"
+        ],
+        [
+          21807,
+          "throw order"
+        ],
+        [
+          22857,
+          "throw order"
+        ],
+        [
+          23907,
+          "throw order"
+        ],
+        [
+          24957,
+          "throw order"
+        ],
+        [
+          26007,
+          "throw order"
+        ],
+        [
+          27057,
+          "throw order"
+        ],
+        [
+          28107,
+          "throw order"
+        ],
+        [
+          29157,
+          "throw order"
+        ],
+        [
+          30207,
+          "throw order"
+        ],
+        [
+          31257,
+          "throw order"
+        ],
+        [
+          32307,
+          "throw order"
+        ],
+        [
+          33357,
+          "throw order"
+        ]
+      ],
+      "duration_s": 34.0,
+      "peak_force_N": 143.3811
+    },
+    {
+      "phase": 5,
+      "seed": 107,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.3243367619754152,
+          0.13717023271164466,
+          0.7429055272190989
+        ],
+        [
+          0.32287877660060516,
+          -0.13504550816473773,
+          0.7429055272190989
+        ],
+        [
+          0.3229117327936517,
+          0.21576532961201064,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 71.6962
+    },
+    {
+      "phase": 5,
+      "seed": 108,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.3264113409546986,
+          0.13871609857112166,
+          0.7429055272190989
+        ],
+        [
+          0.31903045835100907,
+          -0.13888702015665794,
+          0.7429055272190989
+        ],
+        [
+          0.32040108890427643,
+          0.2157583551151342,
+          1.4477220600000003
+        ]
+      ],
+      "passed": false,
+      "consecutive_catches": 1,
+      "per_ball": [
+        1,
+        0,
+        0
+      ],
+      "violations": [
+        [
+          1070,
+          "ball 1 body/floor"
+        ],
+        [
+          1167,
+          "ball 1 drop"
+        ],
+        [
+          1857,
+          "throw order"
+        ],
+        [
+          2907,
+          "throw order"
+        ],
+        [
+          3957,
+          "throw order"
+        ],
+        [
+          5007,
+          "throw order"
+        ],
+        [
+          6057,
+          "throw order"
+        ],
+        [
+          7107,
+          "throw order"
+        ],
+        [
+          8157,
+          "throw order"
+        ],
+        [
+          9207,
+          "throw order"
+        ],
+        [
+          10257,
+          "throw order"
+        ],
+        [
+          11307,
+          "throw order"
+        ],
+        [
+          12357,
+          "throw order"
+        ],
+        [
+          13407,
+          "throw order"
+        ],
+        [
+          14457,
+          "throw order"
+        ],
+        [
+          15507,
+          "throw order"
+        ],
+        [
+          16557,
+          "throw order"
+        ],
+        [
+          17607,
+          "throw order"
+        ],
+        [
+          18657,
+          "throw order"
+        ],
+        [
+          19707,
+          "throw order"
+        ],
+        [
+          20757,
+          "throw order"
+        ],
+        [
+          21807,
+          "throw order"
+        ],
+        [
+          22857,
+          "throw order"
+        ],
+        [
+          23907,
+          "throw order"
+        ],
+        [
+          24957,
+          "throw order"
+        ],
+        [
+          26007,
+          "throw order"
+        ],
+        [
+          27057,
+          "throw order"
+        ],
+        [
+          28107,
+          "throw order"
+        ],
+        [
+          29157,
+          "throw order"
+        ],
+        [
+          30207,
+          "throw order"
+        ],
+        [
+          31257,
+          "throw order"
+        ],
+        [
+          32307,
+          "throw order"
+        ],
+        [
+          33357,
+          "throw order"
+        ]
+      ],
+      "duration_s": 34.0,
+      "peak_force_N": 131.7307
+    },
+    {
+      "phase": 5,
+      "seed": 109,
+      "jitter_mm": 5.0,
+      "initial_position_m": [
+        [
+          0.32328882527059044,
+          0.1408074354742235,
+          0.7429055272190989
+        ],
+        [
+          0.32535216353785706,
+          -0.13907699273901228,
+          0.7429055272190989
+        ],
+        [
+          0.3239925311943693,
+          0.21694501237248132,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 56.1081
+    }
+  ],
+  "summary": {
+    "5": {
+      "passed": 5,
+      "trials": 10,
+      "success_rate": 0.5,
+      "min_catches": 1,
+      "max_catches": 96,
+      "mean_catches": 48.5
+    }
+  }
+}

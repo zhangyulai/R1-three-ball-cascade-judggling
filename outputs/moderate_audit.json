@@ -1,0 +1,35 @@
+[
+  {
+    "file": "outputs/vision_moderate.npz",
+    "phase": 5,
+    "seconds": 34.0,
+    "replay": {
+      "q_error": 0.0,
+      "v_error": 0.0,
+      "palm_error_m": 0.0,
+      "contact_mask_mismatches": 0,
+      "normal_force_error_N": 0.0
+    },
+    "min_limit_margin": {
+      "angle_rad": 0.009849217784137481,
+      "speed_rad_s": 1.4866147028070156,
+      "motor_Nm": 0.980997624857384
+    },
+    "max_position_step_error_m": 1.1102230246251565e-16,
+    "max_free_acceleration_error_m_s2": 1.2612133559741778e-13,
+    "min_ball_surface_gap_m": 0.034233967662052264,
+    "min_ball_z_m": 0.7278368898048296,
+    "min_launch_normal_impulse_Ns": 0.2515721338346231,
+    "min_catch_normal_impulse_Ns": 0.1911503594883805,
+    "excluded_initial_feeds": 1,
+    "confirmed_per_ball": [
+      32,
+      32,
+      32
+    ],
+    "confirmed_catches": 96,
+    "catch_span_s": 33.249,
+    "pass": true,
+    "failures": []
+  }
+]

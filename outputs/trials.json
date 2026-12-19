@@ -1,0 +1,1059 @@
+{
+  "jitter_mm": 0.25,
+  "runs": [
+    {
+      "phase": 2,
+      "seed": 100,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32295387083122173,
+          0.16502873435892124,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 101,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.323008146268776,
+          0.16491016786210808,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 102,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32261637558847284,
+          0.1650234291028574,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 103,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3226927216323322,
+          0.1648426164567503,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 104,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32295566242215545,
+          0.16507653141975095,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 105,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3228554776827715,
+          0.16522618723317792,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 106,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230275839437024,
+          0.1647506574218841,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 107,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3228606479756708,
+          0.1649693016300982,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 108,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32296437692463503,
+          0.16504659492307208,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 2,
+      "seed": 109,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3228082511404296,
+          0.16515116176822717,
+          0.7068570784866096
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 21,
+      "per_ball": [
+        21
+      ],
+      "violations": [],
+      "duration_s": 22.0,
+      "peak_force_N": 30.8678
+    },
+    {
+      "phase": 3,
+      "seed": 100,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230188935966637,
+          0.13744162403190996,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 101,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32307316903421796,
+          0.1373230575350968,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 102,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3226813983539148,
+          0.1374363187758461,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 103,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32275774439777416,
+          0.13725550612973902,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 104,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230206851875974,
+          0.13748942109273968,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 105,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32292050044821347,
+          0.13763907690616664,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 106,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32309260670914436,
+          0.13716354709487283,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 107,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3229256707411128,
+          0.13738219130308693,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 108,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.323029399690077,
+          0.1374594845960608,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 3,
+      "seed": 109,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32287327390587156,
+          0.1375640514412159,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 22,
+      "per_ball": [
+        22
+      ],
+      "violations": [],
+      "duration_s": 23.0,
+      "peak_force_N": 33.6223
+    },
+    {
+      "phase": 4,
+      "seed": 100,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230188935966637,
+          0.13744162403190996,
+          0.7286555272190989
+        ],
+        [
+          0.3227458344022583,
+          -0.1376218712330789,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 101,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32307316903421796,
+          0.1373230575350968,
+          0.7286555272190989
+        ],
+        [
+          0.32299380548739764,
+          -0.1373477079258113,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 102,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3226813983539148,
+          0.1374363187758461,
+          0.7286555272190989
+        ],
+        [
+          0.3230133211700041,
+          -0.13749471690004586,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 103,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32275774439777416,
+          0.13725550612973902,
+          0.7286555272190989
+        ],
+        [
+          0.3226924076454598,
+          -0.13721325769562928,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 104,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230206851875974,
+          0.13748942109273968,
+          0.7286555272190989
+        ],
+        [
+          0.3227094471955261,
+          -0.13758064106945553,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 105,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32292050044821347,
+          0.13763907690616664,
+          0.7286555272190989
+        ],
+        [
+          0.322649767509136,
+          -0.13738999484754114,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 106,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32309260670914436,
+          0.13716354709487283,
+          0.7286555272190989
+        ],
+        [
+          0.32266279612632814,
+          -0.1374112142868623,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 107,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3229256707411128,
+          0.13738219130308693,
+          0.7286555272190989
+        ],
+        [
+          0.3228527714723723,
+          -0.13727595507574158,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 108,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.323029399690077,
+          0.1374594845960608,
+          0.7286555272190989
+        ],
+        [
+          0.3226603555598925,
+          -0.1374680306753376,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 4,
+      "seed": 109,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32287327390587156,
+          0.1375640514412159,
+          0.7286555272190989
+        ],
+        [
+          0.3229764408192349,
+          -0.13747752930445534,
+          0.7286555272190989
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 48,
+      "per_ball": [
+        24,
+        24
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 33.6203
+    },
+    {
+      "phase": 5,
+      "seed": 100,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230188935966637,
+          0.13744162403190996,
+          0.7286555272190989
+        ],
+        [
+          0.3227458344022583,
+          -0.1376218712330789,
+          0.7286555272190989
+        ],
+        [
+          0.3232368271975531,
+          0.22004823585203234,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 63.6557
+    },
+    {
+      "phase": 5,
+      "seed": 101,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32307316903421796,
+          0.1373230575350968,
+          0.7286555272190989
+        ],
+        [
+          0.32299380548739764,
+          -0.1373477079258113,
+          0.7286555272190989
+        ],
+        [
+          0.32289716428059845,
+          0.22021136284321147,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 63.8964
+    },
+    {
+      "phase": 5,
+      "seed": 102,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3226813983539148,
+          0.1374363187758461,
+          0.7286555272190989
+        ],
+        [
+          0.3230133211700041,
+          -0.13749471690004586,
+          0.7286555272190989
+        ],
+        [
+          0.32309244976077317,
+          0.21998194208015298,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 64.0168
+    },
+    {
+      "phase": 5,
+      "seed": 103,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32275774439777416,
+          0.13725550612973902,
+          0.7286555272190989
+        ],
+        [
+          0.3226924076454598,
+          -0.13721325769562928,
+          0.7286555272190989
+        ],
+        [
+          0.3231787712441902,
+          0.21980178121679023,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 52.547
+    },
+    {
+      "phase": 5,
+      "seed": 104,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230206851875974,
+          0.13748942109273968,
+          0.7286555272190989
+        ],
+        [
+          0.3227094471955261,
+          -0.13758064106945553,
+          0.7286555272190989
+        ],
+        [
+          0.32293753464457775,
+          0.2201269442590628,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 63.9959
+    },
+    {
+      "phase": 5,
+      "seed": 105,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32292050044821347,
+          0.13763907690616664,
+          0.7286555272190989
+        ],
+        [
+          0.322649767509136,
+          -0.13738999484754114,
+          0.7286555272190989
+        ],
+        [
+          0.3229482194757415,
+          0.21985300811802333,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 64.5367
+    },
+    {
+      "phase": 5,
+      "seed": 106,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32309260670914436,
+          0.13716354709487283,
+          0.7286555272190989
+        ],
+        [
+          0.32266279612632814,
+          -0.1374112142868623,
+          0.7286555272190989
+        ],
+        [
+          0.32323222114730155,
+          0.21981939965687208,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 52.4544
+    },
+    {
+      "phase": 5,
+      "seed": 107,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3229256707411128,
+          0.13738219130308693,
+          0.7286555272190989
+        ],
+        [
+          0.3228527714723723,
+          -0.13727595507574158,
+          0.7286555272190989
+        ],
+        [
+          0.3229955866396826,
+          0.21978826648060054,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 64.5808
+    },
+    {
+      "phase": 5,
+      "seed": 108,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.323029399690077,
+          0.1374594845960608,
+          0.7286555272190989
+        ],
+        [
+          0.3226603555598925,
+          -0.1374680306753376,
+          0.7286555272190989
+        ],
+        [
+          0.3228700544452138,
+          0.2197879177557567,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 55.0562
+    },
+    {
+      "phase": 5,
+      "seed": 109,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32287327390587156,
+          0.1375640514412159,
+          0.7286555272190989
+        ],
+        [
+          0.3229764408192349,
+          -0.13747752930445534,
+          0.7286555272190989
+        ],
+        [
+          0.3230496265597185,
+          0.21984725061862406,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 64.3597
+    }
+  ],
+  "summary": {
+    "2": {
+      "passed": 10,
+      "trials": 10,
+      "success_rate": 1.0,
+      "min_catches": 21,
+      "max_catches": 21,
+      "mean_catches": 21.0
+    },
+    "3": {
+      "passed": 10,
+      "trials": 10,
+      "success_rate": 1.0,
+      "min_catches": 22,
+      "max_catches": 22,
+      "mean_catches": 22.0
+    },
+    "4": {
+      "passed": 10,
+      "trials": 10,
+      "success_rate": 1.0,
+      "min_catches": 48,
+      "max_catches": 48,
+      "mean_catches": 48.0
+    },
+    "5": {
+      "passed": 10,
+      "trials": 10,
+      "success_rate": 1.0,
+      "min_catches": 96,
+      "max_catches": 96,
+      "mean_catches": 96.0
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "servo": {
+    "arm_natural_frequency_rad_s": 105,
+    "finger_natural_frequency_rad_s": 145,
+    "head_natural_frequency_rad_s": 40,
+    "damping_ratio": 0.9,
+    "speed_limit_rad_s": [15, 15, 16, 16, 16, 3.14, 9, 9, 9, 9, 9, 9],
+    "head_speed_limit_rad_s": 4,
+    "brake_threshold": 0.89
+  },
+  "hand": {
+    "left_center_m": [0.064, -0.053, 0.0],
+    "left_bowl_rad": [0, -0.16581330630893804, 0.06, -1.044530919628203, -0.01, -1.044530919628203, -0.01],
+    "open_after_ms": 93,
+    "opening_ms": 55,
+    "closing_ms": 75,
+    "open_rad": 0.22
+  },
+  "ik": {
+    "damping": 0.002,
+    "normal_x": 0.025,
+    "normal_y": 0.15,
+    "shoulder_roll_weight": 0.095,
+    "shoulder_roll_rad": 0.115
+  }
+}

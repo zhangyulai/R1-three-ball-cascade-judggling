@@ -1,0 +1,761 @@
+{
+  "phase": 2,
+  "duration_s": 22.0,
+  "throws": 21,
+  "consecutive_catches": 21,
+  "per_ball": [
+    21
+  ],
+  "peak_speed_rad_s": [
+    3.61545,
+    0.06013,
+    1.5877,
+    10.26872,
+    0.20405,
+    0.00885,
+    0.87995,
+    0.0396,
+    7.50731,
+    0.06039,
+    7.50474,
+    0.05212,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "peak_motor_Nm": [
+    24.06049,
+    2.72034,
+    1.91526,
+    24.44377,
+    0.1528,
+    3.16308,
+    0.76349,
+    0.28467,
+    2.20635,
+    0.00022,
+    0.29923,
+    0.00315,
+    0.00246,
+    0.18273,
+    0.01112,
+    0.42894,
+    0.03083,
+    0.42781,
+    0.03074,
+    0.00021,
+    0.01041,
+    0.00161,
+    0.02991,
+    0.00459,
+    0.02991,
+    0.00459
+  ],
+  "peak_ball_force_N": [
+    33.0564
+  ],
+  "violations": [],
+  "events": [
+    {
+      "ball": 0,
+      "release_ms": 215,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000511,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 805,
+      "forecast_m": [
+        0.331622,
+        0.164694,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 805,
+      "incoming_mps": [
+        0.01342,
+        -0.00051,
+        -2.87637
+      ],
+      "support_ms": 232,
+      "impact_offset_mm": [
+        2.859,
+        -0.139,
+        2.737
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 1265,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 1854,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 1854,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 232,
+      "impact_offset_mm": [
+        3.062,
+        -0.506,
+        4.136
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 2315,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 2905,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 2905,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 238,
+      "impact_offset_mm": [
+        2.484,
+        0.09,
+        2.734
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 3365,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 3954,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 3954,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 233,
+      "impact_offset_mm": [
+        3.429,
+        -0.569,
+        4.147
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 4415,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 5005,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 5005,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 233,
+      "impact_offset_mm": [
+        3.273,
+        0.073,
+        2.75
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 5465,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 6054,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 6054,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 230,
+      "impact_offset_mm": [
+        3.26,
+        -0.545,
+        4.149
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 6515,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 7105,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 7105,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 234,
+      "impact_offset_mm": [
+        3.035,
+        -0.238,
+        2.742
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 7565,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 8154,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 8154,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 232,
+      "impact_offset_mm": [
+        3.097,
+        -0.346,
+        4.145
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 8615,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 9205,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 9205,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 233,
+      "impact_offset_mm": [
+        2.723,
+        -0.535,
+        2.738
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 9665,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 10255,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 10255,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 238,
+      "impact_offset_mm": [
+        2.5,
+        -0.052,
+        2.734
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 10715,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 11304,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 11304,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 236,
+      "impact_offset_mm": [
+        2.923,
+        -0.507,
+        4.139
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 11765,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 12354,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 12354,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 231,
+      "impact_offset_mm": [
+        3.107,
+        -0.772,
+        4.136
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 12815,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 13405,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 13405,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 231,
+      "impact_offset_mm": [
+        3.142,
+        0.131,
+        2.746
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 13865,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 14455,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 14455,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 232,
+      "impact_offset_mm": [
+        2.741,
+        0.057,
+        2.726
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 14915,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 15505,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 15505,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 239,
+      "impact_offset_mm": [
+        2.501,
+        -0.068,
+        2.734
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 15965,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 16555,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 16555,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 238,
+      "impact_offset_mm": [
+        2.506,
+        0.182,
+        2.727
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 17015,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 17604,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 17604,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 236,
+      "impact_offset_mm": [
+        2.762,
+        -0.66,
+        4.133
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 18065,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 18655,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 18655,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 236,
+      "impact_offset_mm": [
+        2.325,
+        0.5,
+        2.73
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 19115,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 589,
+      "catch_ms": 19704,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 19704,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.86656
+      ],
+      "support_ms": 230,
+      "impact_offset_mm": [
+        3.273,
+        0.246,
+        4.145
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 20165,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 591,
+      "catch_ms": 20756,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 20756,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.88618
+      ],
+      "support_ms": 240,
+      "impact_offset_mm": [
+        1.372,
+        0.378,
+        1.293
+      ]
+    },
+    {
+      "ball": 0,
+      "release_ms": 21215,
+      "source": 0,
+      "apex_m": 1.261451,
+      "v0_mps": [
+        0.013423,
+        -0.000515,
+        2.911528
+      ],
+      "flight_ms": 590,
+      "catch_ms": 21805,
+      "forecast_m": [
+        0.331621,
+        0.164691,
+        0.834
+      ],
+      "receiver": 0,
+      "impact_ms": 21805,
+      "incoming_mps": [
+        0.01342,
+        -0.00052,
+        -2.87637
+      ],
+      "support_ms": 190,
+      "impact_offset_mm": [
+        2.737,
+        0.141,
+        2.742
+      ]
+    }
+  ],
+  "catch_span_s": 21.0,
+  "pass": true,
+  "vision": {
+    "mode": "mild",
+    "fps": 100,
+    "latency_ms": 16,
+    "sigma_mm": [
+      1.5,
+      1.5,
+      2.5
+    ],
+    "drop_probability": 0.02,
+    "frames": 2200,
+    "delivered_frames": 2199,
+    "dropped_per_ball": [
+      42
+    ],
+    "observed_per_ball": [
+      2157
+    ],
+    "drop_fraction": 0.019090909090909092,
+    "preview_updates": 21,
+    "recentered": false
+  },
+  "params": {
+    "F": 590,
+    "D": 460,
+    "bias": [
+      0,
+      0,
+      0
+    ],
+    "preview": 0.7,
+    "look": true
+  },
+  "seed": 0,
+  "jitter_mm": 0.0,
+  "vision_mode": "mild",
+  "recentered": false
+}

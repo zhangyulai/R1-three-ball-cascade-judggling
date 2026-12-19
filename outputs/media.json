@@ -1,0 +1,101 @@
+{
+  "R1_dual_mild_1080p.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "34.000000",
+    "nb_frames": "1020",
+    "max_timestamp_error_s": 3.3333333604446125e-07,
+    "sha256": "7deb32874169bfc5cf1703d9deed66c9df6abca08ce55e436204a40a7243af7b"
+  },
+  "R1_dual_moderate_1080p.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "34.000000",
+    "nb_frames": "1020",
+    "max_timestamp_error_s": 3.3333333604446125e-07,
+    "sha256": "73a6008bda91eddd74d167cdfedc022bf39c10b3b1246fb7dc3d90ed3414c53d"
+  },
+  "R1_endurance_120s.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "120.000000",
+    "nb_frames": "3600",
+    "max_timestamp_error_s": 3.333333467026023e-07,
+    "sha256": "0f99b64ed8fb95ffa21b01af35cc33a84bf922957911cb137e6eff900f106411"
+  },
+  "phase2_oblique.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "50/1",
+    "duration": "22.000000",
+    "nb_frames": "1100",
+    "max_timestamp_error_s": 0.0,
+    "sha256": "916fe4b7b1362c38f24954dee0a791ed38785441feef1cbb573f960338c1f3b4"
+  },
+  "phase3_front.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "50/1",
+    "duration": "23.000000",
+    "nb_frames": "1150",
+    "max_timestamp_error_s": 0.0,
+    "sha256": "fe0c307b3d6055b4b0957d496bde17c1c9a9ab9e7c0ec0f526a89d002eab79c9"
+  },
+  "phase4_front.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "50/1",
+    "duration": "34.000000",
+    "nb_frames": "1700",
+    "max_timestamp_error_s": 0.0,
+    "sha256": "13b009ec27562c149860f5b17e140a3a2b947b0093696edea4a6913211e1661e"
+  },
+  "phase5_front.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "50/1",
+    "duration": "34.000000",
+    "nb_frames": "1700",
+    "max_timestamp_error_s": 0.0,
+    "sha256": "12aaa744b9e54f278a81ba51f3033504e449466844ccde46deec0c417708052a"
+  },
+  "phase5_side.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "50/1",
+    "duration": "34.000000",
+    "nb_frames": "1700",
+    "max_timestamp_error_s": 0.0,
+    "sha256": "67bfdde72c7169e9e552dc2f393170eede53b72ec555c0525830dcca8e03b50d"
+  },
+  "phase5_oblique.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "50/1",
+    "duration": "34.000000",
+    "nb_frames": "1700",
+    "max_timestamp_error_s": 0.0,
+    "sha256": "049d1e807d644d81c790b629d285d5f1730838109bedde955787824e6f171c8c"
+  }
+}

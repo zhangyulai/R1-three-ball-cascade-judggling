@@ -1,0 +1,25 @@
+.venv/
+.localenv/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.partial.mp4
+refs/
+logs/
+research_hand/
+outputs/runs/
+outputs/recheck/
+*.zip
+
+# Development tools and release staging
+/.publish-local/
+/.vscode/
+/.idea/
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+*.part
+/outputs/*.mp4
+/outputs/SHA256SUMS.txt

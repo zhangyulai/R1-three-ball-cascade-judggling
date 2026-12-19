@@ -1,0 +1,606 @@
+{
+  "vision": "mild",
+  "jitter_mm": 0.25,
+  "runs": [
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          63,
+          58,
+          69
+        ],
+        "observed_per_ball": [
+          3336,
+          3341,
+          3330
+        ],
+        "drop_fraction": 0.018627450980392157,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 100,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230188935966637,
+          0.13744162403190996,
+          0.7286555272190989
+        ],
+        [
+          0.3227458344022583,
+          -0.1376218712330789,
+          0.7286555272190989
+        ],
+        [
+          0.3232368271975531,
+          0.22004823585203234,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 53.5382
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          72,
+          65,
+          51
+        ],
+        "observed_per_ball": [
+          3327,
+          3334,
+          3348
+        ],
+        "drop_fraction": 0.01843137254901961,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 101,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32307316903421796,
+          0.1373230575350968,
+          0.7286555272190989
+        ],
+        [
+          0.32299380548739764,
+          -0.1373477079258113,
+          0.7286555272190989
+        ],
+        [
+          0.32289716428059845,
+          0.22021136284321147,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 45.9459
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          60,
+          68,
+          68
+        ],
+        "observed_per_ball": [
+          3339,
+          3331,
+          3331
+        ],
+        "drop_fraction": 0.019215686274509803,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 102,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3226813983539148,
+          0.1374363187758461,
+          0.7286555272190989
+        ],
+        [
+          0.3230133211700041,
+          -0.13749471690004586,
+          0.7286555272190989
+        ],
+        [
+          0.32309244976077317,
+          0.21998194208015298,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 50.7707
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          59,
+          83,
+          74
+        ],
+        "observed_per_ball": [
+          3340,
+          3316,
+          3325
+        ],
+        "drop_fraction": 0.021176470588235293,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 103,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32275774439777416,
+          0.13725550612973902,
+          0.7286555272190989
+        ],
+        [
+          0.3226924076454598,
+          -0.13721325769562928,
+          0.7286555272190989
+        ],
+        [
+          0.3231787712441902,
+          0.21980178121679023,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 64.4902
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          71,
+          62,
+          61
+        ],
+        "observed_per_ball": [
+          3328,
+          3337,
+          3338
+        ],
+        "drop_fraction": 0.019019607843137255,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 104,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3230206851875974,
+          0.13748942109273968,
+          0.7286555272190989
+        ],
+        [
+          0.3227094471955261,
+          -0.13758064106945553,
+          0.7286555272190989
+        ],
+        [
+          0.32293753464457775,
+          0.2201269442590628,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 50.3135
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          73,
+          82,
+          62
+        ],
+        "observed_per_ball": [
+          3326,
+          3317,
+          3337
+        ],
+        "drop_fraction": 0.02127450980392157,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 105,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32292050044821347,
+          0.13763907690616664,
+          0.7286555272190989
+        ],
+        [
+          0.322649767509136,
+          -0.13738999484754114,
+          0.7286555272190989
+        ],
+        [
+          0.3229482194757415,
+          0.21985300811802333,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 46.6165
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          70,
+          83,
+          66
+        ],
+        "observed_per_ball": [
+          3329,
+          3316,
+          3333
+        ],
+        "drop_fraction": 0.021470588235294116,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 106,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32309260670914436,
+          0.13716354709487283,
+          0.7286555272190989
+        ],
+        [
+          0.32266279612632814,
+          -0.1374112142868623,
+          0.7286555272190989
+        ],
+        [
+          0.32323222114730155,
+          0.21981939965687208,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 46.8489
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          76,
+          55,
+          66
+        ],
+        "observed_per_ball": [
+          3323,
+          3344,
+          3333
+        ],
+        "drop_fraction": 0.01931372549019608,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 107,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.3229256707411128,
+          0.13738219130308693,
+          0.7286555272190989
+        ],
+        [
+          0.3228527714723723,
+          -0.13727595507574158,
+          0.7286555272190989
+        ],
+        [
+          0.3229955866396826,
+          0.21978826648060054,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 50.9571
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          74,
+          72,
+          67
+        ],
+        "observed_per_ball": [
+          3325,
+          3327,
+          3332
+        ],
+        "drop_fraction": 0.02088235294117647,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 108,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.323029399690077,
+          0.1374594845960608,
+          0.7286555272190989
+        ],
+        [
+          0.3226603555598925,
+          -0.1374680306753376,
+          0.7286555272190989
+        ],
+        [
+          0.3228700544452138,
+          0.2197879177557567,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 52.808
+    },
+    {
+      "phase": 5,
+      "vision": {
+        "mode": "mild",
+        "fps": 100,
+        "latency_ms": 16,
+        "sigma_mm": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "drop_probability": 0.02,
+        "frames": 3400,
+        "delivered_frames": 3399,
+        "dropped_per_ball": [
+          67,
+          69,
+          59
+        ],
+        "observed_per_ball": [
+          3332,
+          3330,
+          3340
+        ],
+        "drop_fraction": 0.01911764705882353,
+        "preview_updates": 97,
+        "recentered": false
+      },
+      "seed": 109,
+      "jitter_mm": 0.25,
+      "initial_position_m": [
+        [
+          0.32287327390587156,
+          0.1375640514412159,
+          0.7286555272190989
+        ],
+        [
+          0.3229764408192349,
+          -0.13747752930445534,
+          0.7286555272190989
+        ],
+        [
+          0.3230496265597185,
+          0.21984725061862406,
+          1.4477220600000003
+        ]
+      ],
+      "passed": true,
+      "recentered": false,
+      "consecutive_catches": 96,
+      "per_ball": [
+        32,
+        32,
+        32
+      ],
+      "violations": [],
+      "duration_s": 34.0,
+      "peak_force_N": 45.4062
+    }
+  ],
+  "summary": {
+    "5": {
+      "passed": 10,
+      "trials": 10,
+      "success_rate": 1.0,
+      "min_catches": 96,
+      "max_catches": 96,
+      "mean_catches": 96.0
+    }
+  }
+}

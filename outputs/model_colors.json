@@ -1,0 +1,77 @@
+{
+  "source": "assets/r1_dex.xml",
+  "source_sha256": "2394a19ceb7b763cc2ef854b4fd68fc7670bce92ac7acbce48c5910b0320395e",
+  "comparison": "MuJoCo mjv_updateScene effective RGBA before lighting",
+  "robot_geoms_checked": 51,
+  "visible_in_default_geom_groups": 49,
+  "additional_geoms_in_hidden_groups": [
+    "left_hand_adapter_geom",
+    "right_hand_adapter_geom"
+  ],
+  "max_absolute_rgba_error": 0.0,
+  "rgba_to_original_geometry": {
+    "0.79216 0.81961 0.93333 1.00000": [
+      "pelvis_link",
+      "imu_in_pelvis_link",
+      "left_hip_pitch_link",
+      "left_hip_roll_link",
+      "left_hip_yaw_link",
+      "left_knee_link",
+      "left_ankle_pitch_link",
+      "left_ankle_roll_link",
+      "right_hip_pitch_link",
+      "right_hip_roll_link",
+      "right_hip_yaw_link",
+      "right_knee_link",
+      "right_ankle_pitch_link",
+      "right_ankle_roll_link",
+      "waist_roll_link",
+      "waist_yaw_link",
+      "left_shoulder_pitch_link",
+      "left_shoulder_roll_link",
+      "left_shoulder_yaw_link",
+      "left_elbow_link",
+      "left_wrist_roll_link_nofist",
+      "right_shoulder_pitch_link",
+      "right_shoulder_roll_link",
+      "right_shoulder_yaw_link",
+      "right_elbow_link",
+      "right_wrist_roll_link_nofist",
+      "head_pitch_link",
+      "head_yaw_link"
+    ],
+    "1.00000 0.00000 0.00000 1.00000": [
+      "left_ankle_constraint_A_link",
+      "right_ankle_constraint_A_link"
+    ],
+    "0.00000 0.00000 1.00000 1.00000": [
+      "left_ankle_constraint_B_link",
+      "right_ankle_constraint_B_link"
+    ],
+    "0.10000 0.10000 0.11000 1.00000": [
+      "left_hand_palm_link",
+      "left_hand_thumb_0_link",
+      "left_hand_thumb_1_link",
+      "left_hand_thumb_2_link",
+      "left_hand_middle_0_link",
+      "left_hand_middle_1_link",
+      "left_hand_index_0_link",
+      "left_hand_index_1_link",
+      "right_hand_palm_link",
+      "right_hand_thumb_0_link",
+      "right_hand_thumb_1_link",
+      "right_hand_thumb_2_link",
+      "right_hand_middle_0_link",
+      "right_hand_middle_1_link",
+      "right_hand_index_0_link",
+      "right_hand_index_1_link"
+    ],
+    "0.15000 0.15000 0.15000 1.00000": [
+      "left_hand_adapter_geom",
+      "right_hand_adapter_geom"
+    ],
+    "0.25000 0.25000 0.28000 1.00000": [
+      "backpack_visual"
+    ]
+  }
+}

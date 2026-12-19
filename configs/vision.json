@@ -1,0 +1,14 @@
+{
+  "mild": {
+    "fps": 100,
+    "latency_ms": 16,
+    "sigma_mm": [1.5, 1.5, 2.5],
+    "drop_probability": 0.02
+  },
+  "moderate": {
+    "fps": 60,
+    "latency_ms": 24,
+    "sigma_mm": [3.0, 3.0, 5.0],
+    "drop_probability": 0.05
+  }
+}

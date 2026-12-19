@@ -1,0 +1,230 @@
+{
+  "mild": {
+    "movie": "R1_dual_mild_1080p.mp4",
+    "trace": "phase5.npz",
+    "trace_sha256": "39b0324706b527942c8a42529cc9d75d69d51528f73c3fe98a272cca9157ad31",
+    "stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "34.000000",
+      "nb_frames": "1020",
+      "max_timestamp_error_s": 3.3333333604446125e-07,
+      "sha256": "7deb32874169bfc5cf1703d9deed66c9df6abca08ce55e436204a40a7243af7b"
+    },
+    "colors": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "frames": 1020,
+    "frame_numbering": "zero-based",
+    "left": {
+      "camera": "main",
+      "first_last_sim_tick": [
+        0,
+        33967
+      ],
+      "source_crop_xywh": [
+        480,
+        0,
+        960,
+        1080
+      ],
+      "minimum_margin_after_crop_px": 43.13116294213384,
+      "criterion": "At least 50 matching pixels and 10% of each central disk (0.75 projected radius)",
+      "minimum_matching_pixels": [
+        368,
+        362,
+        373
+      ],
+      "minimum_matching_fraction": [
+        0.3572815533980582,
+        0.35145631067961164,
+        0.36213592233009706
+      ],
+      "matched_frames_per_ball": [
+        1020,
+        1020,
+        1020
+      ],
+      "matched_ball_positions": 3060,
+      "expected_ball_positions": 3060,
+      "missed_frame_ball_pairs": [],
+      "passed": true
+    },
+    "right": {
+      "camera": "head",
+      "attached_to": "head_yaw_link",
+      "vertical_fov_deg": 125.0,
+      "principal_point_in_panel_px": [
+        480.0,
+        540.0
+      ],
+      "first_last_sim_tick": [
+        0,
+        33967
+      ],
+      "criterion": "At least 50 matching pixels and 1% of the in-panel sphere silhouette. Partial occlusions can still be visible.",
+      "visible_frames_per_ball": [
+        1020,
+        1020,
+        1016
+      ],
+      "visible_fraction_per_ball": [
+        1.0,
+        1.0,
+        0.996078431372549
+      ],
+      "minimum_matching_pixels": [
+        2650,
+        2569,
+        0
+      ],
+      "minimum_matching_fraction": [
+        0.49588027576929544,
+        0.48779264214046825,
+        0.0
+      ],
+      "all_three_visible_frames": 1016,
+      "all_three_visible_fraction": 0.996078431372549,
+      "outside_panel_frames_per_ball": [
+        0,
+        0,
+        2
+      ],
+      "in_panel_below_threshold_frames_per_ball": [
+        0,
+        0,
+        2
+      ],
+      "missed_frame_indices": {
+        "red": [],
+        "yellow": [],
+        "blue": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "external_registration_passed": true
+  },
+  "moderate": {
+    "movie": "R1_dual_moderate_1080p.mp4",
+    "trace": "vision_moderate.npz",
+    "trace_sha256": "fbeb8f6844799854bf20d264c076dc1857a41a778ce651f3b28e1c168fd54e95",
+    "stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "34.000000",
+      "nb_frames": "1020",
+      "max_timestamp_error_s": 3.3333333604446125e-07,
+      "sha256": "73a6008bda91eddd74d167cdfedc022bf39c10b3b1246fb7dc3d90ed3414c53d"
+    },
+    "colors": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "frames": 1020,
+    "frame_numbering": "zero-based",
+    "left": {
+      "camera": "main",
+      "first_last_sim_tick": [
+        0,
+        33967
+      ],
+      "source_crop_xywh": [
+        480,
+        0,
+        960,
+        1080
+      ],
+      "minimum_margin_after_crop_px": 43.13116294213384,
+      "criterion": "At least 50 matching pixels and 10% of each central disk (0.75 projected radius)",
+      "minimum_matching_pixels": [
+        372,
+        361,
+        373
+      ],
+      "minimum_matching_fraction": [
+        0.3611650485436893,
+        0.3504854368932039,
+        0.36213592233009706
+      ],
+      "matched_frames_per_ball": [
+        1020,
+        1020,
+        1020
+      ],
+      "matched_ball_positions": 3060,
+      "expected_ball_positions": 3060,
+      "missed_frame_ball_pairs": [],
+      "passed": true
+    },
+    "right": {
+      "camera": "head",
+      "attached_to": "head_yaw_link",
+      "vertical_fov_deg": 125.0,
+      "principal_point_in_panel_px": [
+        480.0,
+        540.0
+      ],
+      "first_last_sim_tick": [
+        0,
+        33967
+      ],
+      "criterion": "At least 50 matching pixels and 1% of the in-panel sphere silhouette. Partial occlusions can still be visible.",
+      "visible_frames_per_ball": [
+        1020,
+        1020,
+        1016
+      ],
+      "visible_fraction_per_ball": [
+        1.0,
+        1.0,
+        0.996078431372549
+      ],
+      "minimum_matching_pixels": [
+        2599,
+        2581,
+        0
+      ],
+      "minimum_matching_fraction": [
+        0.48750422154677475,
+        0.4789181925079792,
+        0.0
+      ],
+      "all_three_visible_frames": 1016,
+      "all_three_visible_fraction": 0.996078431372549,
+      "outside_panel_frames_per_ball": [
+        0,
+        0,
+        2
+      ],
+      "in_panel_below_threshold_frames_per_ball": [
+        0,
+        0,
+        2
+      ],
+      "missed_frame_indices": {
+        "red": [],
+        "yellow": [],
+        "blue": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "external_registration_passed": true
+  }
+}
